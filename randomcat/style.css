@@ -1,0 +1,26 @@
+
+
+body {
+  font-family: "Arial", sans-serif;
+}
+
+footer {
+  position: fixed;
+  height: fit-content;
+  width: 100%;
+  bottom: 0;
+  text-align: center;
+}
+
+button {
+  padding: 7px;
+}
+
+.main {
+align-items: center;
+text-align: center;
+}
+
+#cat-img {
+  margin: 10px;
+}

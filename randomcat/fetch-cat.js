@@ -7,7 +7,7 @@ const response = await fetch("https://api.thecatapi.com/v1/images/search"); // A
 const data = await response.json();
 const imgurl = data[0].url; // turns out it was on a array instead - oh?
 document.getElementById("cat-img").innerHTML='<img src="' + imgurl + '" width="15%" height="15%"> </img>'; // pulls the image from the json array into the html document through the div "cat-img"
-document.getElementById("cat-img-info").innerHTML='<p> ID: ' + data[0].id + ' - URL: <a href="' + data[0].url + '">' + data[0].url;
+document.getElementById("cat-img-info").innerHTML='<p> ID: ' + data[0].id + ' - URL: <a href="' + data[0].url + '">' + data[0].url + "</a>";
 }
 
 
